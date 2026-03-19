@@ -1,0 +1,8 @@
+Nomes:
+
+    - Charlotte
+    - Rafael
+    - Juracy
+    - Felipe
+    - Vitor
+    - Gabriel

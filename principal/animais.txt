@@ -1,0 +1,8 @@
+Animais:
+
+    - Foca
+    - Tamanduá
+    - Kiwi
+    - Urso
+    - Cavalo
+    - Jacaré
